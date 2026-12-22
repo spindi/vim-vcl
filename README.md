@@ -92,3 +92,8 @@ Run the tests with `test/run.sh`, or `VIM_BIN=nvim test/run.sh` for Neovim. Add
 This plugin began as a combination of
 [vcl-vim-plugin](https://github.com/smerrill/vcl-vim-plugin) and
 [vim-varnish](https://github.com/varnishcache-friends/vim-varnish).
+
+## Licence
+
+[MIT](LICENSE). [NOTICE](NOTICE) has the licences of the projects that parts of
+this plugin come from.
